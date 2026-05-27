@@ -1,0 +1,19 @@
+# Pianoles Lars Nelissen — _redirects
+# Live routes:
+#   / = homepage
+#   /pianoles/ = lesson info page
+#   /about/ = bio page (canonical slug)
+#   /contact/ = contact page
+
+# /over-mij/ → /about/ (canonical slug from WP is /about/)
+/over-mij/       /about/     301
+/over-mij        /about/     301
+
+# WordPress system pages → homepage
+/home/           /           301
+/home            /           301
+
+# Blocksy demo CPT → homepage
+/projects/       /           301
+/projects        /           301
+/project/*       /           301
